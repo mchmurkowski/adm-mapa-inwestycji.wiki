@@ -1,1 +1,0 @@
-Krótki tutorial w ramach wspólnego projektu Sieci Analityków Danych Miejskich.
